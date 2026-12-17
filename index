@@ -171,43 +171,32 @@
    SETTINGS  -  edit only this block
    ===================================================================== */
 const PROFILE = {
-  name:   "Rusdion Mars",                         // Your display name
+  name:   "Rusdi\'s Repository",                         // Your display name
   handle: "rusdionmars",                          // Your handle (no @ needed)
-  bio:    "Write one short line about yourself here.",  // Edit your bio
-  avatar: ""                                      // Paste a PNG link of your logo/photo between the quotes
+  bio:    "",  // Edit your bio
+  avatar: "https://upload.wikimedia.org/wikipedia/commons/1/18/Color-white.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"                                      // Paste a PNG link of your logo/photo between the quotes
 };
 
 const LINKS = [
   {
-    title:       "Instagram",                              // Button label
-    description: "Daily photos and behind the scenes",     // Small line under the label
-    url:         "https://instagram.com/rusdionmars",      // PASTE the destination link here
-    icon:        ""                                        // PASTE a PNG icon link here
+    title:       "PRU Mapped",                              // Button label
+    description: "Malaysia\'s historical elections mapped",     // Small line under the label
+    url:         "https://sites.google.com/view/pru-mapped/home",      // PASTE the destination link here
+    icon:        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaI-04ItMi3Zx1IUsK7LSMHRVQgETeKdsWzBuP9tP-y-FGpf6UnEXrCD8&s=10"                                        // PASTE a PNG icon link here
   },
   {
-    title:       "YouTube",
-    description: "Watch my latest videos",
-    url:         "https://youtube.com/@rusdionmars",
-    icon:        ""
+    title:       "UM Elects",
+    description: "UM Campus Election Results from 2020 - 2026",
+    url:         "https://rusdionmars.github.io/UM-Elects/",
+    icon:        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-FEyvraMBqxHB35G2ef4ohxY7jwhcjh4vXmNTK7IooA&s=10"
   },
   {
-    title:       "TikTok",
-    description: "Short clips and updates",
+    title:       "Rusdi\'s Records",
+    description: "Digital crate and shelf of personal vinyl records",
     url:         "https://tiktok.com/@rusdionmars",
-    icon:        ""
-  },
-  {
-    title:       "Website",
-    description: "My portfolio and projects",
-    url:         "https://example.com",
-    icon:        ""
-  },
-  {
-    title:       "Contact",
-    description: "Work with me, send an email",
-    url:         "mailto:you@example.com",
-    icon:        ""
+    icon:        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3lGq5b-ArutHebC5P8_c3_ZuU7Hr9m3CHZGGWp0zIMg&s=10"
   }
+
   // To add a link: copy one block above, paste it here, and put a comma between blocks.
 ];
 /* ===================== END OF SETTINGS ===================== */
